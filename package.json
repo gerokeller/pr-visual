@@ -50,8 +50,8 @@
     "url": "https://github.com/gerokeller/pr-visual/issues"
   },
   "dependencies": {
-    "playwright": "^1.60.0",
-    "sharp": "^0.34.5",
+    "playwright": "^1.61.0",
+    "sharp": "^0.35.1",
     "tsx": "^4.22.4"
   },
   "devDependencies": {
