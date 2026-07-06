@@ -50,9 +50,9 @@
     "url": "https://github.com/gerokeller/pr-visual/issues"
   },
   "dependencies": {
-    "playwright": "^1.60.0",
-    "sharp": "^0.34.5",
-    "tsx": "^4.22.4"
+    "playwright": "^1.61.1",
+    "sharp": "^0.35.3",
+    "tsx": "^4.23.0"
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.15",
